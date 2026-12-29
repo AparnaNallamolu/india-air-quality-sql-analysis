@@ -4,7 +4,7 @@
 Which cities have the highest PM2.5 readings, and how does Hyderabad compare?
 
 ## Data
-[Real time Air Quality Index from various locations](https://data.gov.in/resource/real-time-air-quality-index-various-locations), data.gov.in (3,962 rows, 11 columns), downloaded 28 December 2026.
+[Real time Air Quality Index from various locations](https://data.gov.in/resource/real-time-air-quality-index-various-locations), data.gov.in (3,962 rows, 11 columns), downloaded 28 December 2026, 1:00 pm.
 
 ## Tools
 Python, pandas, SQLite (SQL)
